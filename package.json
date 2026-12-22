@@ -1,0 +1,33 @@
+{
+  "name": "dsh-codearts-resign-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keeps DSH credential CODEARTS_RESIGN in sync with the CodeArts plugin's signed-in account for billion-context request re-signing.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "jsonc.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

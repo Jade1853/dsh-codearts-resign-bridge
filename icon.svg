@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="码道凭据同步">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#2f6df6"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 25a16 16 0 0 0-27.5-7"/>
+    <path d="M17 39a16 16 0 0 0 27.5 7"/>
+    <path d="M19.5 10v8h8"/>
+    <path d="M44.5 54v-8h-8"/>
+  </g>
+  <circle cx="32" cy="32" r="5" fill="#ffffff"/>
+</svg>

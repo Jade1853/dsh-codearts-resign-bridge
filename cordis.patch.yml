@@ -1,0 +1,5 @@
+- insert:
+    - id: codearts-resign-bridge
+      name: dsh-codearts-resign-bridge
+      config:
+        ensureBiliConfig: true

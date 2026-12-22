@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "码道凭据同步",
+    "description": "把码道插件登录得到的 accessKeyId / secretAccessKey / securityToken 自动同步到 DSH 凭据 CODEARTS_RESIGN，并把本地代理 billion-context 的重签凭据（resign.sdk-hmac-sha256.credentialRef）指向它。码道令牌每两小时轮换一次，本插件跟随 ~/.dsh/.codearts-accounts.json 的变化自动更新；同步失败或码道登录过期时，在输入框下方显示一行提示，提示你到 设置 → CodeArts 重新登录。使用前提：DSH 已安装 dsh-codearts 插件并登录了码道账号。关掉本插件后不会再同步，billion-context 会因拿不到重签凭据而拒绝码道请求。"
+  }
+}

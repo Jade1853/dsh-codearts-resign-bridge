@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CodeArts credential sync",
+    "description": "Keeps DSH credential CODEARTS_RESIGN in sync with the account signed in to the CodeArts plugin (accessKeyId, secretAccessKey, securityToken), and points billion-context's re-sign setting (resign.sdk-hmac-sha256.credentialRef) at it. CodeArts tokens rotate every two hours; this plugin follows changes in ~/.dsh/.codearts-accounts.json and re-syncs automatically. When syncing fails or the CodeArts sign-in expires, one line appears below the composer telling you to sign in again in Settings → CodeArts. Requires the dsh-codearts plugin with a signed-in CodeArts account. Turning the plugin off stops syncing, and billion-context will refuse CodeArts requests because it has no re-sign credential."
+  }
+}
